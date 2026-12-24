@@ -115,7 +115,7 @@ The article develops a structured framework for wartime public policy analysis. 
   <a href="https://www.tweedekamer.nl/kamerstukken/brieven_regering/detail?did=2025D28850&amp;id=2025Z12694" style="color: black;">Dutch House of Representatives</a>
   and informed
   <a href="https://www.tweedekamer.nl/kamerstukken/detail?did=2026D30090&amp;id=2026Z13281" style="color: black;">three subsequent government research reports</a>
-  on inequalities in the criminal justice system.
+  on inequalities in the criminal justice system
 </li>
         <li>
   Media coverage:
