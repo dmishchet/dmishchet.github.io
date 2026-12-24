@@ -33,7 +33,7 @@ author_profile: true
   <h3 style="margin-top: 15px; margin-bottom: 5px; color: #b80057; font-weight: normal;">
       <a href="https://dmishchet.github.io/Policy_Conflict.pdf">Public Policy and Armed Conflict: A Doctrinal Inquiry into the Boundaries of Enforcement </a>
   </h3>
- <p style="margin-bottom: 0;"><i><b>Netherlands International Law Review</b> (Accepted)</i></p>
+ <p style="margin-bottom: 0;"><i><b>Netherlands International Law Review</b> (Forthcoming)</i></p>
   <ul style="padding-left: 20px; margin-top: 5px; margin-bottom: 0; font-size: 14px;">
     <li>
       Abstract: <a href="#" id="toggleAbstractButton9" onclick="toggleVisibility('abstractContent9','toggleAbstractButton9'); return false;" style="text-decoration: underline; color: black; margin-left: 0;">Show</a>
@@ -67,7 +67,7 @@ The article develops a structured framework for wartime public policy analysis. 
       <li>Awards: <a href="https://eale.org/eale-awards/goran-skogh-award" style="color: black;">Göran Skogh Best Paper Award in Law & Economics</a> by European Association of Law and Economics</li>
     </ul>
   </div>
-  <h3 style="margin-top: 15px; margin-bottom: 5px; color: #b80057; font-weight: normal;">Cumulative Disadvantage in Youth Justice: Migration, Class and Intersectionality</h3>
+  <h3 style="margin-top: 15px; margin-bottom: 5px; color: #b80057; font-weight: normal;">Unpacking Disadvantage: Migration Background, Socio-Economic Status and Inequalities in Youth Justice Outcomes</h3>
 <div style="margin-top: 5px; padding-left: 0; font-size: 14px;">
     <ul style="padding-left: 20px; margin-top: 0; margin-bottom: 0;">
       <li>
@@ -93,6 +93,7 @@ The article develops a structured framework for wartime public policy analysis. 
 <div style="padding-left: 0;"> 
     <h3 style="margin-top: 7.5px; margin-bottom: 5px; color: #b80057; font-weight: normal;">
   <a href="https://dmishchet.github.io/WODC_Report_2025.pdf">From Suspicion to Imprisonment: A Statistical Study into the Influence of Migration Background on Outcomes in the Dutch Criminal Justice System</a> </h3>
+     <p style="margin-bottom: 0;"><i><b>WODC Report</b></I>, 2025</p>
   <div style="margin-top: 5px; padding-left: 0; font-size: 14px;">
     <ul style="padding-left: 20px; margin-top: 0; margin-bottom: 0;">
       <li>
@@ -108,6 +109,23 @@ The article develops a structured framework for wartime public policy analysis. 
         <a style="color: black;">Willemijn Bezemer</a>,
         <a style="color: black;">Niels Netten</a> 
         </li>
+        <li>
+  Policy impact:
+  Submitted to the
+  <a href="https://www.tweedekamer.nl/kamerstukken/brieven_regering/detail?did=2025D28850&amp;id=2025Z12694" style="color: black;">Dutch House of Representatives</a>
+  and informed
+  <a href="https://www.tweedekamer.nl/kamerstukken/detail?did=2026D30090&amp;id=2026Z13281" style="color: black;">three subsequent government research reports</a>
+  on inequalities in the criminal justice system.
+</li>
+        <li>
+  Media coverage:
+  <a href="https://www.nrc.nl/nieuws/2025/06/19/mensen-met-een-migratieachtergrond-ondervinden-nadeel-bij-vrijwel-elke-stap-in-de-strafrechtketen-a4897552" style="color: black;">NRC</a>,
+  <a href="https://nos.nl/artikel/2571798-rapport-mensen-met-migratieachtergrond-ondervinden-nadelen-in-strafrechtketen" style="color: black;">NOS</a>,
+  <a href="https://www.nu.nl/discriminatie/6359786/verdachten-met-migratieachtergrond-hebben-grotere-kans-om-in-cel-te-belanden.html" style="color: black;">NU.nl</a>,
+  <a href="https://www.njb.nl/nieuws/etnische-selectiviteit-speelt-rol-bij-oververtegenwoordiging-verdachten-met-migratieachtergrond-in-strafrechtketen/" style="color: black;">Nederlands Juristenblad</a>,
+  <a href="https://www.mr-online.nl/wodc-migranten-krijgen-in-vergelijkbare-situaties-vaker-en-zwaardere-straffen/" style="color: black;">Mr. Online</a>,
+  <a href="https://www.dutchnews.nl/2025/06/minority-suspects-more-likely-to-face-jail-due-to-ethnic-bias/" style="color: black;">DutchNews</a>
+</li>
     </ul>
   </div>
 
